@@ -1,4 +1,4 @@
-The following procedures are necessary for the project to work on the deployment server and your own server:
+The following procedures are necessary for the project to work on the deployment server and your local machine:
 
 **Prerequisited**
 * Node.js installed
