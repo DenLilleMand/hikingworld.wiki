@@ -10,6 +10,12 @@ The following procedures are necessary for the project to work on the deployment
 * Run npm run build in the root of the project 
 * Inside your Mysql cli/workbench run all the commands stored in **hikingworld\project_files\sql.txt** (These files will create the required database tables)
 
+**Copy config files**
+* Navigate to the following folder: hikingworld\src\server\config\defaults
+* Copy all files from this folder to: hikingworld\src\server\config
+* Delete the prefix **default** 
+* Insert all the relevant details inside the files. Server credentials, captcha credentials etc.
+
 **Run commands**
 * npm start (This will boot the http server)
 * Inside your desired browser navigate to localhost:3000
