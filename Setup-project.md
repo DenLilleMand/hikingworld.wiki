@@ -17,6 +17,6 @@ The following procedures are necessary for the project to work on the deployment
 * Insert all the relevant details inside the files. Server credentials, captcha credentials etc.
 
 **Run commands**
-* npm start (This will boot the http server)
+* **npm start** in the root of the folder (This will boot the http server)
 * Inside your desired browser navigate to localhost:3000
 * Now the website is running. If anything is not working try to re-run all the build steps. You can watch the errors and messages from the command line during execution.
