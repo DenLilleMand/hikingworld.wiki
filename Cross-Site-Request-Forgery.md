@@ -4,7 +4,7 @@ Cross Site Request Forgery is basically people tampering with our website from a
 To prevent this we use CSRF tokens. When rendering the html pages we insert hidden CSRF fields containing a hashed value. This value is also stored in the session on the server side. When submitting the form the value inside the form is compared to the value inside the session. If it evaluates to true the request is coming from a trusted source. This method is quite similar to captchas, but are not identical. Captchas uses user interaction, while CSRF tokens is hidden from the user and depends on the browser.
 
 To generate a CSRF token in this project you have to use the request function called csrfToken. This is called the following way: req.csrfToken(). This token will have to be rendered as a hidden input field inside a form with the name csrf. Like:
-**<input type="hidden" name="csrf" value=<%- JSON.stringify(csrfToken) %>>**
+**input type="hidden" name="csrf" value=<%- JSON.stringify(csrfToken) %>**
 
 When validating on the server side you have to use the function called validateCSRFToken inside the authentication.js file. 
 
